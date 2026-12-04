@@ -7,7 +7,7 @@ public class FizzBuzz {
         if (number % 3 == 0) {
             return "Fizz";
         }
-        if (number % 5 == 0) {
+        if (isBuzz(number)) {
             return "Buzz";
         }
         return String.valueOf(number);
@@ -15,6 +15,10 @@ public class FizzBuzz {
 
     public static boolean isFizzBuzz(int n) {
         return n % 15 == 0;
+    }
+
+    public static boolean isBuzz(int n) {
+        return n % 5 == 0;
     }
 
     public static int countFrom1To100() {
