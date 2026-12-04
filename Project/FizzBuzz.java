@@ -1,5 +1,15 @@
 public class FizzBuzz {
 
+    public static String convert(int number) {
+        if (isFizzBuzz(number)) {
+            return "FizzBuzz";
+        }
+        if (number % 3 == 0) {
+            return "Fizz";
+        }
+        return String.valueOf(number);
+    }
+
     public static boolean isFizzBuzz(int n) {
         return n % 15 == 0;
     }
